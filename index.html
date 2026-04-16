@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coding Tasks M1-M14</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <h1>JavaScript Tasks Dashboard</h1>
+        <p>
+          Semua hasil tugas meeting 1 sampai 14 berjalan di satu halaman. Output
+          `console.log` juga tampil di bawah.
+        </p>
+      </header>
+
+      <section class="card info">
+        <h2>Status</h2>
+        <ul>
+          <li>Memuat semua file JavaScript di folder ini.</li>
+          <li>Output console asli tetap aktif di DevTools.</li>
+          <li>Output yang sama ditampilkan ke panel log web.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="meeting-head">
+          <h2>Navigasi Meeting</h2>
+          <button id="run-all" type="button">Run Semua</button>
+        </div>
+        <nav id="meeting-nav" class="meeting-nav"></nav>
+      </section>
+
+      <section class="card">
+        <h2>Hasil per Meeting</h2>
+        <div id="meeting-grid" class="meeting-grid"></div>
+      </section>
+
+      <section class="card">
+        <div class="console-head">
+          <h2>Console Mirror</h2>
+          <button id="clear-log" type="button">Clear</button>
+        </div>
+        <pre id="console-output" class="console-output"></pre>
+      </section>
+    </main>
+  </body>
+</html>

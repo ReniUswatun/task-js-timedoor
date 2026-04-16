@@ -1,0 +1,227 @@
+:root {
+  color-scheme: light;
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --primary-soft: #dbeafe;
+  --border: #e5e7eb;
+  --console: #0f172a;
+  --console-text: #d1fae5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, var(--bg));
+  color: var(--text);
+}
+
+.page {
+  width: min(1000px, 92%);
+  margin: 40px auto;
+  display: grid;
+  gap: 20px;
+}
+
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  color: #1e3a8a;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.info ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.info li {
+  margin: 8px 0;
+}
+
+.console-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.meeting-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+#run-all {
+  border: 1px solid #86efac;
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#run-all:hover {
+  background: #bbf7d0;
+}
+
+.meeting-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.meeting-chip {
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.meeting-chip:hover {
+  background: #dbeafe;
+}
+
+.meeting-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+.meeting-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: #fafcff;
+}
+
+.meeting-item h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.meeting-status {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.meeting-status.ok {
+  color: #166534;
+}
+
+.meeting-status.fail {
+  color: #b91c1c;
+}
+
+.meeting-item button {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.meeting-item button:hover {
+  background: #f1f5f9;
+}
+
+.meeting-hint {
+  margin: 0 0 10px;
+  color: #475569;
+  font-size: 13px;
+}
+
+.meeting-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.meeting-actions button {
+  border: 1px solid #fcd34d;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.meeting-actions button:hover {
+  background: #fde68a;
+}
+
+.meeting-output {
+  margin: 10px 0 0;
+  min-height: 120px;
+  max-height: 220px;
+  overflow: auto;
+  background: #0b1220;
+  color: #bbf7d0;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#clear-log {
+  border: 1px solid #93c5fd;
+  background: var(--primary-soft);
+  color: #1d4ed8;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#clear-log:hover {
+  background: #bfdbfe;
+}
+
+.console-output {
+  margin: 0;
+  min-height: 280px;
+  max-height: 55vh;
+  overflow: auto;
+  background: var(--console);
+  color: var(--console-text);
+  border-radius: 12px;
+  padding: 14px;
+  line-height: 1.45;
+  font-size: 14px;
+  border: 1px solid #1e293b;
+}
